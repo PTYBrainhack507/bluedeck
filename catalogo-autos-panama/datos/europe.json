@@ -1,0 +1,480 @@
+{
+ "group": "europe",
+ "brands_checked": [
+  {
+   "brand": "Volkswagen",
+   "distributor": "Domingo Alonso Panamá",
+   "website": "https://www.volkswagen.com.pa",
+   "status": "ok",
+   "notes": "Precios 'desde' por modelo en la web oficial (incl. ITBMS). En banda: Taos (30,990), Tiguan (38,990), Amarok (42,990). Fuera: Tera 21,990, Nivus 22,990, T-Cross 24,990, Jetta 25,500 (BG), Saveiro 16,990 (BG), Teramont 64,990. ID.4 no ofrecido en Panamá."
+  },
+  {
+   "brand": "Renault",
+   "distributor": "Renault Panamá (Motores Modernos)",
+   "website": "https://renaultpanama.com",
+   "status": "ok",
+   "notes": "En banda: Arkana (desde 32,490), Austral Techno (37,490). Fuera: Kardian 24,690, Duster desde 27,990 / Techno Turbo 29,990, Koleos esprit Alpine 48,990. Filante sin precio ('comercializado en Asia'). Oroch no listado."
+  },
+  {
+   "brand": "Peugeot",
+   "distributor": "No confirmado",
+   "website": "https://www.peugeot.com.pa",
+   "status": "sin precios públicos",
+   "notes": "Sitio oficial bloquea el acceso automatizado (Akamai 403). No se hallaron precios vigentes 2026 en Banco General, prensa ni agregadores (Deagencia solo tiene precios 2020-2022)."
+  },
+  {
+   "brand": "Citroën",
+   "distributor": "No confirmado",
+   "website": null,
+   "status": "sin precios públicos",
+   "notes": "No se encontró sitio ni precios de Panamá."
+  },
+  {
+   "brand": "Opel",
+   "distributor": "No confirmado",
+   "website": null,
+   "status": "sin precios públicos",
+   "notes": "No se encontró presencia/precios en Panamá."
+  },
+  {
+   "brand": "DS",
+   "distributor": "No confirmado",
+   "website": "https://dspanama.com",
+   "status": "sin precios públicos",
+   "notes": "dspanama.com es una página Squarespace casi vacía, sin modelos ni precios."
+  },
+  {
+   "brand": "Fiat",
+   "distributor": "Autostar",
+   "website": "https://www.fiatpanama.com",
+   "status": "ok (ningún modelo en banda)",
+   "notes": "Sitio bloquea acceso (403). Banco General: Cronos desde 15,878, Pulse 18,990, Fastback 26,990 – todos bajo la banda. Titano/Strada sin precio hallado."
+  },
+  {
+   "brand": "BMW",
+   "distributor": "Bavarian Motors",
+   "website": "https://bmw.com.pa",
+   "status": "ok (ningún modelo en banda)",
+   "notes": "Web sin precios. Banco General: 118i Executive desde 46,900; X1 desde 47,900; X5 desde 79,887 – sobre la banda."
+  },
+  {
+   "brand": "MINI",
+   "distributor": "Bavarian Motors",
+   "website": "https://mini.com.pa",
+   "status": "ok (ningún modelo en banda)",
+   "notes": "Web sin precios. Banco General: Countryman desde 47,900; 3 Puertas desde 48,900 – sobre la banda."
+  },
+  {
+   "brand": "Mercedes-Benz",
+   "distributor": "Autostar",
+   "website": "https://www.mercedes-benz.com.pa",
+   "status": "ok (ningún modelo en banda)",
+   "notes": "Sitio 403. Banco General: GLB 200 desde 55,000; GLE 450 desde 90,000. GLA/CLA sin precio hallado."
+  },
+  {
+   "brand": "Audi",
+   "distributor": "Consúltenos, S.A.",
+   "website": "https://www.audi.com.pa",
+   "status": "ok (ningún modelo en banda)",
+   "notes": "Sitio 403. Banco General: A6 desde 59,345; Q5 Sportback 60,747; Q7 71,495; Q8 85,981; e-tron Sportback 89,719. Q2/Q3/A3 sin precio hallado."
+  },
+  {
+   "brand": "Volvo",
+   "distributor": "Astara (nuevo distribuidor)",
+   "website": "https://www.volvocars.com/pa",
+   "status": "sin precios públicos 2026",
+   "notes": "Sitio 403. Único precio hallado: EX30 Core año 2025 B/.42,693 aprox. con ITBMS (Deagencia, ene-2025) – año modelo fuera de alcance."
+  },
+  {
+   "brand": "Land Rover",
+   "distributor": "No confirmado",
+   "website": null,
+   "status": "sin precios públicos",
+   "notes": "No se halló sitio ni precios en Panamá; Banco General no lista modelos."
+  },
+  {
+   "brand": "Porsche",
+   "distributor": "Porsche Center Panamá",
+   "website": "https://panama-city.porsche.com/es",
+   "status": "fuera de banda",
+   "notes": "Sitio con límite de solicitudes (429). Deagencia lista Macan desde ~B/.67k y Taycan ~B/.99k+ (desactualizado); ningún modelo cerca de la banda."
+  },
+  {
+   "brand": "Skoda",
+   "distributor": "No confirmado",
+   "website": null,
+   "status": "no vendida en Panamá (no hallada)",
+   "notes": "Sin evidencia de distribuidor ni precios en Panamá."
+  },
+  {
+   "brand": "Cupra/SEAT",
+   "distributor": "No confirmado",
+   "website": null,
+   "status": "no vendida en Panamá (no hallada)",
+   "notes": "Sin evidencia de distribuidor ni precios en Panamá."
+  }
+ ],
+ "vehicles": [
+  {
+   "model_id": "vw-taos",
+   "brand": "Volkswagen",
+   "brand_country": "Alemania",
+   "model": "Taos",
+   "version": "Comfortline 1.4 TSI AT (versión de entrada)",
+   "year": 2026,
+   "type": "SUV compacto",
+   "powertrain": "Gasolina",
+   "price_usd": 30990,
+   "itbms_included": "Sí",
+   "price_with_itbms_usd": 30990,
+   "price_note": "Precio 'desde' de lista publicado por Volkswagen Panamá (incl. ITBMS). La versión de entrada se identifica como Comfortline por la ficha técnica adjunta al anuncio del mismo precio en Banco General (Domingo Alonso Panamá). Highline sin precio público.",
+   "price_source_url": "https://www.volkswagen.com.pa/es.html",
+   "price_source_note": "volkswagen.com.pa (home, carrusel de modelos): 'Desde: B/. 30,990 incl. ITBMS' enlazado a /es/modelos/taos.html; confirmado en clasificados Banco General 'Volkswagen Taos Desde $30990 – Domingo Alonso Panamá', ficha 'TAOS COMFORTLINE'. Visto 2026-12-07.",
+   "dealer": "Domingo Alonso Panamá (distribuidor Volkswagen)",
+   "engine": "1.4L TSI 4 cil. turbo, inyección directa",
+   "displacement_cc": 1395,
+   "hp": 150,
+   "torque_nm": 250,
+   "transmission": "Automática Tiptronic 8 vel.",
+   "drivetrain": "FWD",
+   "fuel": "Gasolina",
+   "consumption": null,
+   "ev_range_km": null,
+   "seats": 5,
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "tech": [
+    "Pantalla VW Play 10\" con Apple CarPlay/Android Auto (App-Connect)",
+    "Digital Cockpit",
+    "Cargador inalámbrico",
+    "Keyless y encendido por botón",
+    "Rines 18\"",
+    "Maletero 500 L",
+    "USB-C 1a y 2a fila"
+   ],
+   "adas": [
+    "Front Assist (alerta de colisión con frenado autónomo)",
+    "Control crucero adaptativo Stop & Go",
+    "Monitoreo de punto ciego con alerta de tráfico cruzado",
+    "Mantenimiento de carril (LKAS)",
+    "Detector de fatiga",
+    "Sensores de estacionamiento con frenado automático en reversa",
+    "Cámara de reversa",
+    "Frenado post-colisión",
+    "Monitor de presión de llantas",
+    "6 bolsas de aire"
+   ],
+   "warranty": "3 años o 100,000 km (ficha Domingo Alonso Panamá)",
+   "spec_source_url": "https://www.bgeneral.com/wp-content/uploads/2025/07/TAOS%20COMFORTLINE,%202.pdf",
+   "photo_note": "Fotos oficiales del sitio Volkswagen Panamá (volkswagen.com.pa, assets.volkswagen.com); imágenes referenciales, pueden mostrar versión superior.",
+   "photos": {
+    "front": "img/vw-taos/front.jpg",
+    "rear": "img/vw-taos/rear.jpg",
+    "dash": "img/vw-taos/dash.jpg",
+    "seats": "img/vw-taos/seats.jpg"
+   }
+  },
+  {
+   "model_id": "vw-tiguan",
+   "brand": "Volkswagen",
+   "brand_country": "Alemania",
+   "model": "Tiguan",
+   "version": "Life 250 TSI 1.4 DSG",
+   "year": 2026,
+   "type": "SUV compacto",
+   "powertrain": "Gasolina",
+   "price_usd": 38990,
+   "itbms_included": "Sí",
+   "price_with_itbms_usd": 38990,
+   "price_note": "Precio 'desde' de lista Volkswagen Panamá (incl. ITBMS); corresponde a la versión Life (ficha 'TIGUAN LIFE' adjunta al anuncio Banco General de igual precio). Versión Elegance sin precio público.",
+   "price_source_url": "https://www.volkswagen.com.pa/es.html",
+   "price_source_note": "volkswagen.com.pa: 'Desde: B/. 38,990 incl. ITBMS' enlazado a /es/modelos/tiguan.html; clasificados Banco General 'Volkswagen Tiguan Desde $38990 – Domingo Alonso Panamá' (Tiguan 2026), ficha 'TIGUAN LIFE'. Visto 2026-12-07.",
+   "dealer": "Domingo Alonso Panamá (distribuidor Volkswagen)",
+   "engine": "1.4L TSI 4 cil. turbo (110 kW)",
+   "displacement_cc": null,
+   "hp": 150,
+   "torque_nm": 250,
+   "transmission": "Automática DSG 7 vel.",
+   "drivetrain": "FWD",
+   "fuel": "Gasolina",
+   "consumption": null,
+   "ev_range_km": null,
+   "seats": 5,
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "tech": [
+    "Pantalla táctil 12.9\" con Apple CarPlay/Android Auto",
+    "Digital Cockpit Pro 10.25\" con memoria de perfil",
+    "Climatizador doble zona",
+    "Cargador inalámbrico",
+    "Portón eléctrico",
+    "Asiento conductor eléctrico con lumbar",
+    "Driving Experience Selection",
+    "Keyless",
+    "Rines 18\"",
+    "Maletero 750 L (según ficha)"
+   ],
+   "adas": [
+    "Front Assist con frenado autónomo",
+    "Control crucero adaptativo Stop & Go",
+    "Park Assist y sensores delanteros/traseros con frenado en reversa",
+    "Monitoreo de punto ciego con tráfico cruzado",
+    "Light Assist",
+    "Detector de fatiga",
+    "Monitor de peatones y ciclistas",
+    "Frenado post-colisión",
+    "Cámara de reversa",
+    "Monitor de presión de llantas",
+    "6 bolsas de aire"
+   ],
+   "warranty": "3 años o 100,000 km (ficha Domingo Alonso Panamá)",
+   "spec_source_url": "https://www.bgeneral.com/wp-content/uploads/2025/08/TIGUAN%20LIFE.pdf",
+   "photo_note": "Frente y tablero: fotos oficiales Volkswagen Panamá; trasera y asientos: fotos oficiales Volkswagen Argentina (mismo Tiguan 3a gen.). Imágenes referenciales.",
+   "photos": {
+    "front": "img/vw-tiguan/front.jpg",
+    "rear": "img/vw-tiguan/rear.jpg",
+    "dash": "img/vw-tiguan/dash.jpg",
+    "seats": "img/vw-tiguan/seats.jpg"
+   }
+  },
+  {
+   "model_id": "vw-amarok",
+   "brand": "Volkswagen",
+   "brand_country": "Alemania",
+   "model": "Amarok",
+   "version": "Versión de entrada 'desde' (anuncio BG adjunta ficha Highline 3.0 V6)",
+   "year": 2026,
+   "type": "Pickup",
+   "powertrain": "Diésel",
+   "price_usd": 42990,
+   "itbms_included": "Sí",
+   "price_with_itbms_usd": 42990,
+   "price_note": "DUDA: VW Panamá publica 'Desde B/. 42,990 incl. ITBMS' para Amarok, pero en la página del modelo lista Highline V6 a USD 47,990 y Extreme V6 a USD 51,990. El anuncio de Banco General a $42,990 adjunta ficha 'Amarok Highline 3.0 V6'. La versión exacta a 42,990 no está confirmada (podría ser una versión 2.0 TDI). Banda extra 40,001–43,000.",
+   "price_source_url": "https://www.volkswagen.com.pa/es.html",
+   "price_source_note": "volkswagen.com.pa: 'Desde: B/. 42,990 incl. ITBMS' enlazado a /es/modelos/amarok.html; clasificados Banco General 'Volkswagen Amarok Desde $42990 – Domingo Alonso Panamá'. Visto 2026-12-07.",
+   "dealer": "Domingo Alonso Panamá (distribuidor Volkswagen)",
+   "engine": "3.0L V6 TDI turbodiésel (según ficha adjunta; no confirmado para el precio de entrada)",
+   "displacement_cc": null,
+   "hp": 272,
+   "torque_nm": 580,
+   "transmission": "Automática 8 vel.",
+   "drivetrain": "4x4",
+   "fuel": "Diésel",
+   "consumption": null,
+   "ev_range_km": null,
+   "seats": 5,
+   "length_mm": 5250,
+   "width_mm": 1950,
+   "height_mm": 1830,
+   "tech": [
+    "Pantalla Composition Touch 9\" con Apple CarPlay/Android Auto",
+    "Climatronic",
+    "Asientos eléctricos con lumbar",
+    "Tapicería de cuero",
+    "Rines 18\"",
+    "USB-A + 2 USB-C"
+   ],
+   "adas": [
+    "Safer Tag (alerta de colisión frontal, alerta de cambio de carril, detector de peatones, reconocimiento de límite de velocidad)",
+    "Frenado post-colisión",
+    "ESC/ABS off-road/ASR",
+    "Sensores delanteros y traseros",
+    "Cámara de reversa",
+    "Monitor de presión de llantas",
+    "6 bolsas de aire"
+   ],
+   "warranty": "3 años o 100,000 km (ficha Domingo Alonso Panamá)",
+   "spec_source_url": "https://www.bgeneral.com/wp-content/uploads/2025/07/VW-FICHA-TECNICA-AMAROK-HIGHLINE.pdf",
+   "photo_note": "Fotos oficiales del sitio Volkswagen Panamá (Amarok 2025/26 facelift); pueden mostrar versión Extreme V6.",
+   "photos": {
+    "front": "img/vw-amarok/front.jpg",
+    "rear": "img/vw-amarok/rear.jpg",
+    "dash": "img/vw-amarok/dash.jpg",
+    "seats": "img/vw-amarok/seats.jpg"
+   }
+  },
+  {
+   "model_id": "renault-arkana",
+   "brand": "Renault",
+   "brand_country": "Francia",
+   "model": "Arkana",
+   "version": "Techno Mild Hybrid 1.3 TCe EDC (versión de entrada 'desde')",
+   "year": 2026,
+   "type": "Crossover",
+   "powertrain": "Híbrido ligero (MHEV)",
+   "price_usd": 32490,
+   "itbms_included": "Sí",
+   "price_with_itbms_usd": 32490,
+   "price_note": "Precio 'desde' publicado por Renault Panamá, ITBMS incluido. El catálogo Panamá lista versiones techno y esprit Alpine; el precio 'desde' se asume de la versión techno (no lo dice explícitamente). esprit Alpine sin precio público. Año modelo no indicado en la web (se asume 2026).",
+   "price_source_url": "https://renaultpanama.com/autos/renault-arkana",
+   "price_source_note": "renaultpanama.com/autos/renault-arkana: 'desde $32,490 ITBMS incluido'. Visto 2026-12-07.",
+   "dealer": "Renault Panamá (Motores Modernos, según dominio de citas de taller)",
+   "engine": "1.3L turbo 4 cil. + sistema mild hybrid 12V",
+   "displacement_cc": null,
+   "hp": 140,
+   "torque_nm": null,
+   "transmission": "Automática doble embrague EDC 7 vel.",
+   "drivetrain": "FWD",
+   "fuel": "Gasolina",
+   "consumption": "60 km/galón promedio (WLTP, según Renault Panamá)",
+   "ev_range_km": null,
+   "seats": 5,
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "tech": [
+    "Pantalla táctil 9.3\" con navegación y conexión inalámbrica",
+    "Audio Bose (9 parlantes, según versión)",
+    "Llave/tarjeta manos libres",
+    "3 modos de conducción"
+   ],
+   "adas": [
+    "Control crucero adaptativo Stop & Go",
+    "Cámara 360°",
+    "Asistente de mantenimiento de carril",
+    "Frenado de emergencia",
+    "19 sistemas de asistencia (según Renault Panamá)",
+    "6 bolsas de aire"
+   ],
+   "warranty": null,
+   "spec_source_url": "https://renaultpanama.com/pdfs/Brochure-Arkana.pdf",
+   "photo_note": "Fotos oficiales del sitio Renault Panamá (renaultpanama.com); muestran Arkana fase 2 esprit Alpine. La foto de asientos es un recorte de la foto oficial de interior.",
+   "photos": {
+    "front": "img/renault-arkana/front.jpg",
+    "rear": "img/renault-arkana/rear.jpg",
+    "dash": "img/renault-arkana/dash.jpg",
+    "seats": "img/renault-arkana/seats.jpg"
+   }
+  },
+  {
+   "model_id": "renault-austral",
+   "brand": "Renault",
+   "brand_country": "Francia",
+   "model": "Austral",
+   "version": "Techno 1.3 Turbo CVT-X",
+   "year": 2026,
+   "type": "SUV compacto",
+   "powertrain": "Gasolina",
+   "price_usd": 37490,
+   "itbms_included": "Sí",
+   "price_with_itbms_usd": 37490,
+   "price_note": "Precio de lista publicado por Renault Panamá para la única versión listada (Techno), ITBMS incluido. Año modelo no indicado (se asume 2026).",
+   "price_source_url": "https://renaultpanama.com/autos/renault-austral",
+   "price_source_note": "renaultpanama.com/autos/renault-austral: '$37,490 ITMBS incluido – versión Techno'. Visto 2026-12-07.",
+   "dealer": "Renault Panamá (Motores Modernos, según dominio de citas de taller)",
+   "engine": "1.3L turbo 4 cil.",
+   "displacement_cc": null,
+   "hp": 150,
+   "torque_nm": 250,
+   "transmission": "CVT-X",
+   "drivetrain": "FWD",
+   "fuel": "Gasolina",
+   "consumption": null,
+   "ev_range_km": null,
+   "seats": 5,
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "tech": [
+    "Cockpit digital 12.3\"",
+    "Pantalla táctil 9\" OpenR Link con Google integrado",
+    "Head-up display",
+    "Climatizador dual",
+    "Cargador inalámbrico",
+    "Techo panorámico fijo",
+    "Multi-Sense 5 modos",
+    "Keyless",
+    "Asientos traseros deslizables",
+    "Maletero hasta 575 L",
+    "Rines 18\""
+   ],
+   "adas": [
+    "Asistente de frenado de emergencia",
+    "Luces Matrix LED Vision",
+    "Sensores delanteros y traseros",
+    "Cámara de retroceso",
+    "Freno electrónico con auto hold",
+    "Monitor de presión de llantas",
+    "6 bolsas de aire"
+   ],
+   "warranty": null,
+   "spec_source_url": "https://renaultpanama.com/pdfs/Brochure-Austral.pdf",
+   "photo_note": "Fotos reales de Wikimedia Commons (Renault Austral fase 1: exteriores techno en concesionario UK; interior LHD esprit Alpine). Las fotos oficiales de Renault Panamá eran de baja resolución (600 px). Pueden diferir de la versión Panamá.",
+   "photos": {
+    "front": "img/renault-austral/front.jpg",
+    "rear": "img/renault-austral/rear.jpg",
+    "dash": "img/renault-austral/dash.jpg",
+    "seats": "img/renault-austral/seats.jpg"
+   }
+  }
+ ],
+ "not_found": [
+  {
+   "brand": "Volkswagen",
+   "model": "Taos Highline",
+   "reason": "VW Panamá solo publica precio 'desde' (Comfortline); Highline sin precio público vigente."
+  },
+  {
+   "brand": "Volkswagen",
+   "model": "Tiguan Elegance",
+   "reason": "Sin precio público (solo 'desde' 38,990 de Life); podría caer en banda extra o sobre ella."
+  },
+  {
+   "brand": "Renault",
+   "model": "Arkana esprit Alpine",
+   "reason": "Sin precio público; solo 'desde' 32,490."
+  },
+  {
+   "brand": "Peugeot",
+   "model": "3008 / 5008 / 2008 GT / Landtrek",
+   "reason": "Sitio oficial inaccesible (403) y sin precios vigentes 2026 en fuentes panameñas."
+  },
+  {
+   "brand": "Citroën",
+   "model": "C5 Aircross / C4 / Basalt / C3 Aircross",
+   "reason": "Sin precios de Panamá hallados."
+  },
+  {
+   "brand": "Opel",
+   "model": "Grandland / Frontera / Mokka",
+   "reason": "Sin precios ni distribuidor hallado en Panamá."
+  },
+  {
+   "brand": "DS",
+   "model": "DS 3 / DS 4 / DS 7",
+   "reason": "Sitio sin contenido de modelos/precios."
+  },
+  {
+   "brand": "Volvo",
+   "model": "EX30 Core",
+   "reason": "Solo precio año 2025 (B/.42,693 aprox., Deagencia ene-2025); sin precio 2026/2027."
+  },
+  {
+   "brand": "Volvo",
+   "model": "XC40 / EX40",
+   "reason": "Sin precio vigente de Panamá."
+  },
+  {
+   "brand": "Mercedes-Benz",
+   "model": "GLA / CLA / Clase A",
+   "reason": "Sin precio hallado; GLB 200 ya cuesta 55,000."
+  },
+  {
+   "brand": "Audi",
+   "model": "Q2 / Q3 / A3",
+   "reason": "Sin precio hallado; modelos listados por el distribuidor parten de 59,345."
+  },
+  {
+   "brand": "Land Rover",
+   "model": "Discovery Sport / Range Rover Evoque / Defender",
+   "reason": "Sin precios públicos en Panamá."
+  },
+  {
+   "brand": "Fiat",
+   "model": "Titano",
+   "reason": "Sin precio de Panamá hallado."
+  }
+ ]
+}
